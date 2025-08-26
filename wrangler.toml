@@ -1,0 +1,8 @@
+name = "kits-clone-bot"
+main = "src/worker.ts"
+compatibility_date = "2025-08-01"
+compatibility_flags = ["nodejs_compat"]
+browser = { binding = "BROWSER", type = "browser" }
+[[r2_buckets]]
+binding = "WAVS"
+bucket_name = "kits-clone-uploads"

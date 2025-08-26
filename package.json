@@ -1,0 +1,13 @@
+{
+  "name": "kits-clone-bot",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@cloudflare/puppeteer": "^22",
+    "wrangler": "^3"
+  },
+  "scripts": {
+    "dev": "wrangler dev --remote",
+    "deploy": "wrangler deploy"
+  }
+}
